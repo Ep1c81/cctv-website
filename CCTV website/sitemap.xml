@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thsolucionescr.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://thsolucionescr.com/images/camara-ptz-960.webp</image:loc></image:image>
     <image:image><image:loc>https://thsolucionescr.com/images/domo-exterior-960.webp</image:loc></image:image>
     <image:image><image:loc>https://thsolucionescr.com/images/bala-exterior-960.webp</image:loc></image:image>
@@ -11,4 +11,10 @@
     <image:image><image:loc>https://thsolucionescr.com/images/disco-duro-960.webp</image:loc></image:image>
     <image:image><image:loc>https://thsolucionescr.com/images/logo.jpg</image:loc></image:image>
   </url>
+  <url><loc>https://thsolucionescr.com/camaras-de-seguridad/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://thsolucionescr.com/camaras-para-negocios/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://thsolucionescr.com/instalacion-cctv/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://thsolucionescr.com/cercas-electricas/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://thsolucionescr.com/electricidad/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://thsolucionescr.com/aire-acondicionado/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
